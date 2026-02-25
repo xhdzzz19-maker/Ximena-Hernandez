@@ -1,0 +1,21 @@
+<table>
+<tr>
+<th>Name</th>
+<th>Designation</th>
+<th>Department</th>
+</tr>
+<tr>
+<td>Alice</td>
+<td>Software Engineer</td>
+<td rowspan="2">Web Development</td>
+</tr>
+<tr>
+<td>Bob</td>
+<td>Designer</td>
+</tr>
+<tr>
+<td>Charlie</td>
+<td>Manager</td>
+<td>Sales</td>
+</tr>
+</table>
